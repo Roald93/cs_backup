@@ -24,10 +24,12 @@ Add a new line to add more entries for copying files.
 robocopy "C:\source\path\mapname_folder" "D:\destination\path\mapname_folder" /E /R:3 /W:5 /LOG:"D:\path\logs\mapname_backup_log.txt"
 ```
 
-## 2. Task Scheduler
-Before you begin: make sure the files are available offline.
+## 2. OneDrive
+In case of OneDrive: Before you begin, make sure the files are available offline.
 - RMB on the folder on OneDrive on your file system and "Always keep on this device". 
-- Run the script when logging into your computer (with a delay so the cloud can be synced) and every following hour: 
+
+## 3. Task Scheduler
+Run the script when logging into your computer (with a delay so the cloud can be synced) and every following hour: 
 
 1. Open Task Scheduler (Win + R → taskschd.msc).
 2. Click Create Task…
