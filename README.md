@@ -25,21 +25,23 @@ robocopy "C:\source\path\mapname_folder" "D:\destination\path\mapname_folder" /E
 ```
 
 ## 2. Task Scheduler
-Run the script when logging into your computer (with a 15 minute delay so the cloud can be synced) and every following hour: 
+Before you begin: make sure the files are available offline.
+- RMB on the folder on OneDrive on your file system and "Always keep on this device". 
+- Run the script when logging into your computer (with a delay so the cloud can be synced) and every following hour: 
 
 1. Open Task Scheduler (Win + R → taskschd.msc).
 2. Click Create Task…
 3. Under the General tab:
-    - Name your task (e.g., CS2_Backups).
+    - Name your task
     - Check Run only when user is logged on (or adjust as needed).
+    - Check 'Hidden' to run the script on the background
 4. Under the Triggers tab:
     - Click New…
-    - Set Begin the task: At log on
-    - Delay task for: 15 minutes
-    - Check Repeat task every: 1 hour (duration: Indefinitely).
+    - Set 'Begin the task': At log on
+    - Delay task for: 15 minutes or so
+    - Check 'Repeat task every': 1 hour' (duration: Indefinitely).
 5. Under the Actions tab:
 - Click New…
 - Action: Start a program
 - Program/script: Browse to your .bat file.
-- (Optional) Adjust settings under Conditions and Settings as desired (e.g., allow task to run on battery or wake the computer).
 6. Click OK to save the task.
